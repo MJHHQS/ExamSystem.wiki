@@ -1,1 +1,1 @@
-Welcome to the ExamSystem wiki!
+ExamSystem wiki!
